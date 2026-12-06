@@ -120,8 +120,8 @@
     "LICENSE"
   ],
   "devDependencies": {
-    "dotenv-cli": "^11.0.0",
-    "knip": "^6.4.1"
+    "dotenv-cli": "^11.1.0",
+    "knip": "^6.53.0"
   },
   "dependencies": {
     "@standard-schema/spec": "^1.1.0",
