@@ -25,7 +25,7 @@
     "effect": "catalog:",
     "lucide-react": "^1.88.0",
     "nitro": "latest",
-    "radix-ui": "^1.8.2",
+    "radix-ui": "catalog:",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "shadcn": "^4.24.1",
@@ -45,6 +45,6 @@
     "@vitejs/plugin-react": "catalog:",
     "jsdom": "catalog:",
     "vite": "^8.4.1",
-    "web-vitals": "^5.3.0"
+    "web-vitals": "^6.2.3"
   }
 }
