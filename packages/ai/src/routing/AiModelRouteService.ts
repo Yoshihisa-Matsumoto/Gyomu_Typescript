@@ -83,7 +83,7 @@ export interface AiModelRouteService {
   readonly streamText: (
     params: StreamTextParams,
   ) => Effect.Effect<
-    StreamTextResult<Record<string, never>, never>,
+    StreamTextResult<Record<string, never>, Record<string, unknown>, never>,
     RouteNotFoundError | AiError,
     ModelRoutes
   >

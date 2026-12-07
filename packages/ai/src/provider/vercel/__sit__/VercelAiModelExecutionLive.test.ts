@@ -62,6 +62,7 @@ describeIfApiKey('VercelAiExecutionLive Integration', () => {
   `,
           })
         }),
+        layer,
       )
 
       expect(result.object.name).toBeDefined()
@@ -79,6 +80,7 @@ describeIfApiKey('VercelAiExecutionLive Integration', () => {
             value: 'hello world',
           })
         }),
+        layer,
       )
 
       expect(result.length).toBeGreaterThan(0)
@@ -97,6 +99,7 @@ describeIfApiKey('VercelAiExecutionLive Integration', () => {
             prompt: 'Say hello in one short sentence',
           })
         }),
+        layer,
       )
 
       let fullText = ''
@@ -106,7 +109,7 @@ describeIfApiKey('VercelAiExecutionLive Integration', () => {
       }
 
       expect(fullText.length).toBeGreaterThan(0)
-    }, 30_000)
+    }, 50_000)
   })
 
   describe('tool', () => {
@@ -152,6 +155,6 @@ If the tool is available, always call it first.`,
       )
       console.log('Output', JSON.stringify(result, null, 2))
       expect(result.message.parts.find((m) => m.type == 'text')?.text).toContain('sunny')
-    }, 30_000)
+    }, 50_000)
   })
 })

@@ -71,7 +71,7 @@ typings/
 .next
 log/
 dist/
-.tsbuildinfo
+*.tsbuildinfo
 # turborepo
 .turbo
 storybook-static/

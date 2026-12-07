@@ -1,6 +1,6 @@
 {
   "name": "@gyomu/ai-react",
-  "version": "1.1.4",
+  "version": "1.1.5",
   "description": "",
   "type": "module",
   "publishConfig": {
@@ -37,7 +37,7 @@
     "version": "git add -A src",
     "postversion": "git push && git push --tags",
     "schema-gen": "kysely-codegen --dialect mssql --env-file=.env --config-file=.kysely-codegenrc.json",
-    "sit": "dotenv -e .env -- vitest --config=./vitest.sit.config.ts --typecheck.tsconfig=./tsconfig.vitest.json"
+    "sit": "dotenv run -f .env -- vitest --config=./vitest.sit.config.ts --typecheck.tsconfig=./tsconfig.vitest.json"
   },
   "keywords": [],
   "author": "",

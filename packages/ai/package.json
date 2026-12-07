@@ -1,6 +1,6 @@
 {
   "name": "@gyomu/ai",
-  "version": "1.1.4",
+  "version": "1.1.5",
   "description": "",
   "type": "module",
   "publishConfig": {
@@ -39,7 +39,7 @@
     "version": "git add -A src",
     "postversion": "git push && git push --tags",
     "schema-gen": "kysely-codegen --dialect mssql --env-file=.env --config-file=.kysely-codegenrc.json",
-    "sit": "dotenv -e .env -- vitest --config=./vitest.sit.config.ts --typecheck.tsconfig=./tsconfig.vitest.json"
+    "sit": "dotenv run -f .env -- vitest --config=./vitest.sit.config.ts --typecheck.tsconfig=./tsconfig.vitest.json"
   },
   "keywords": [],
   "author": "",
@@ -57,7 +57,7 @@
     "@gyomu/approval-core": "workspace:^",
     "@gyomu/infra": "workspace:^",
     "@gyomu/schema": "workspace:^",
-    "@mastra/core": "^1.78.0",
+    "@mastra/core": "^1.87.0",
     "@standard-schema/spec": "^1.1.0",
     "ai": "catalog:",
     "effect": "catalog:"

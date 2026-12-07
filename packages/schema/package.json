@@ -1,6 +1,6 @@
 {
   "name": "@gyomu/schema",
-  "version": "1.1.4",
+  "version": "1.1.5",
   "description": "",
   "type": "module",
   "publishConfig": {
@@ -108,7 +108,7 @@
     "build:ci": "pnpm run clean && pnpm run build",
     "version": "git add -A src",
     "postversion": "git push && git push --tags",
-    "sit": "dotenv -e .env -- vitest --config=./vitest.sit.config.ts --typecheck.tsconfig=./tsconfig.vitest.json"
+    "sit": "dotenv run -f .env -- vitest --config=./vitest.sit.config.ts --typecheck.tsconfig=./tsconfig.vitest.json"
   },
   "keywords": [],
   "author": "",
@@ -120,8 +120,8 @@
     "LICENSE"
   ],
   "devDependencies": {
-    "dotenv-cli": "^11.0.0",
-    "knip": "^6.4.1"
+    "dotenv-cli": "^11.1.0",
+    "knip": "^6.53.0"
   },
   "dependencies": {
     "@standard-schema/spec": "^1.1.0",
