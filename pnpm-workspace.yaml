@@ -4,10 +4,10 @@ packages:
   - packages/*
 
 catalog:
-  "@ai-sdk/anthropic": ^3.0.146
-  "@ai-sdk/google": ^3.0.152
-  "@ai-sdk/openai": ^3.0.147
-  "@ai-sdk/react": ^3.0.346
+  "@ai-sdk/anthropic": ^4.0.115
+  "@ai-sdk/google": ^4.0.133
+  "@ai-sdk/openai": ^4.0.130
+  "@ai-sdk/react": ^4.0.196
   "@effect/platform-node": 4.2.1
   "@storybook/addon-a11y": ^11.0.2
   "@storybook/addon-docs": ^11.0.2
@@ -20,7 +20,7 @@ catalog:
   "@types/react-dom": ^19.3.0
   "@vitejs/plugin-react": ^6.3.1
   "@vitest/coverage-v8": ^5.1.2
-  ai: 6.0.237
+  ai: ^7.1.1
   date-fns: ^4.4.0
   dotenv: ^18.0.10
   effect: 4.2.1

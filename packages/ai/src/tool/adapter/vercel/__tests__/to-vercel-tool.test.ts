@@ -25,7 +25,7 @@ describe('toVercelTool', () => {
       {
         name: 'x',
       },
-      { messages: [], toolCallId: '' },
+      { messages: [], toolCallId: '', context: {} },
     )
 
     expect(execute).toHaveBeenCalledWith(

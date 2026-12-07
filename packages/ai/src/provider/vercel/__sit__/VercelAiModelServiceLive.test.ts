@@ -35,7 +35,7 @@ describeIfApiKey('VercelAiServiceLive Integration', () => {
       )
       console.log(result)
       expect(result.message.parts.find((m) => m.type == 'text')?.text).toContain('hello')
-    }, 30_000)
+    }, 50_000)
   })
 
   describe('generateObject', () => {
@@ -65,7 +65,7 @@ describeIfApiKey('VercelAiServiceLive Integration', () => {
       expect(result.object.name).toBeDefined()
 
       expect(typeof result.object.age).toBe('number')
-    }, 30_000)
+    }, 50_000)
   })
 
   describe('embed', () => {
@@ -83,7 +83,7 @@ describeIfApiKey('VercelAiServiceLive Integration', () => {
       expect(result.length).toBeGreaterThan(0)
 
       expect(typeof result[0]).toBe('number')
-    }, 30_000)
+    }, 50_000)
   })
 
   describe('streamText', () => {
@@ -105,7 +105,7 @@ describeIfApiKey('VercelAiServiceLive Integration', () => {
       }
 
       expect(fullText.length).toBeGreaterThan(0)
-    }, 30_000)
+    }, 50_000)
   })
 
   describe('tool', () => {
@@ -141,6 +141,6 @@ describeIfApiKey('VercelAiServiceLive Integration', () => {
       )
       console.log('Output', JSON.stringify(result, null, 2))
       expect(result.message.parts.find((m) => m.type == 'text')?.text).toContain('sunny')
-    }, 30_000)
+    }, 50_000)
   })
 })

@@ -40,7 +40,7 @@
     "Sprepare": "pnpm run build",
     "version": "git add -A src",
     "postversion": "git push && git push --tags",
-    "sit": "dotenv -e .env -- vitest --config=./vitest.sit.config.ts --typecheck.tsconfig=./tsconfig.vitest.json"
+    "sit": "dotenv run -f .env -- vitest --config=./vitest.sit.config.ts --typecheck.tsconfig=./tsconfig.vitest.json"
   },
   "keywords": [],
   "author": "",

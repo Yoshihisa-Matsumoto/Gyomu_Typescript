@@ -217,7 +217,10 @@ export interface AiModelService {
    */
   readonly streamText: (
     params: StreamTextParams,
-  ) => Effect.Effect<StreamTextResult<Record<string, never>, never>, AiError>
+  ) => Effect.Effect<
+    StreamTextResult<Record<string, never>, Record<string, unknown>, never>,
+    AiError
+  >
 
   /**
    * Generates a structured object based on the provided schema.

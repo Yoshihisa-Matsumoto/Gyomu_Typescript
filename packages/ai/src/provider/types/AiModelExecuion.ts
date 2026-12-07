@@ -77,7 +77,10 @@ export interface AiModelExecution {
   readonly streamText: (
     registry: AiModelRegistry,
     params: StreamTextParams,
-  ) => Effect.Effect<StreamTextResult<Record<string, never>, never>, AiError>
+  ) => Effect.Effect<
+    StreamTextResult<Record<string, never>, Record<string, unknown>, never>,
+    AiError
+  >
 
   /**
    * Generates a structured object matching the specified schema using the provided AI model registry and configuration.
