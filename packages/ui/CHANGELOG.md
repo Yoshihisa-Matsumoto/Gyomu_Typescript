@@ -1,5 +1,11 @@
 # @gyomu/ui
 
+## 1.1.5
+
+### Patch Changes
+
+- dependency upgrade
+
 ## 1.1.4
 
 ### Patch Changes

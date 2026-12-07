@@ -1,5 +1,13 @@
 # @gyomu/approval-core
 
+## 1.1.5
+
+### Patch Changes
+
+- dependency upgrade
+- Updated dependencies
+  - @gyomu/schema@1.1.5
+
 ## 1.1.4
 
 ### Patch Changes

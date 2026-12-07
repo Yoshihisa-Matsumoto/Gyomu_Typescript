@@ -1,5 +1,14 @@
 # @gyomu/config
 
+## 1.1.5
+
+### Patch Changes
+
+- dependency upgrade
+- Updated dependencies
+  - @gyomu/infra@1.1.5
+  - @gyomu/schema@1.1.5
+
 ## 1.1.4
 
 ### Patch Changes
